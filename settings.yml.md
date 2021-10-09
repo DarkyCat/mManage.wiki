@@ -18,7 +18,7 @@ rcon
 ![](https://i.imgur.com/RRxHqsr.png)
 
 join-actions
-* custom-join-msg - кастомное сообщение игрока при входе
+* custom-join-msg - сообщение при входе игрока (если пусто не отправляет)
 * full-heal-on-join: true/false - Восстановление здоровья при входе
 * full-food-on-join: true/false - Восстановление голода при входе
 * default-gamemode: 0/1/2/3 - Установка режима игры игроку при входе
@@ -27,3 +27,10 @@ join-actions
 effects: true/false - выдача эффектов при входе на сервер
 
 ![](https://i.imgur.com/mjzERlj.png)
+
+quit-actions
+* custom-quit-msg: - сообщение при выходе игрока (если пусто не отправляет)
+* clear-effects - Снятие эффектов при выходе (работает только с эффектами которые из join-actions)
+
+
+![](https://i.imgur.com/o8SEEj5.png)
