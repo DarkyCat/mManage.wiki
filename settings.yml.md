@@ -34,3 +34,7 @@ quit-actions
 * deop-after-leave: true/false - Снятие опки при выходе с сервера, если она есть
 
 ![](https://i.imgur.com/o8SEEj5.png)
+
+damage-actions: true/false - Отключение урон при различных обстоятельствах
+
+![](https://i.imgur.com/0zmj5AU.png)
