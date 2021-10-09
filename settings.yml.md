@@ -1,7 +1,26 @@
-Блок rcon:
 
-* enable: true - Включает функции ниже (общая кнопка включения и выключения :D)
+rcon
+* enable: true/false- Включает функции ниже (общая кнопка включения и выключения :D)
 * log-message - Отправляет сообщение с командой при использовании RCON (Плейсхолдер: {cmd} - выводит команду)
-* patch-exploit: true - Патчит плохие команды, которые могут быть выполнены через RCON.
+* patch-exploit: true/false- Патчит плохие команды, которые могут быть выполнены через RCON.
 * detect-exploit-message - Отправляет сообщение при обнаружение команду которая может причинить вред серверу
 ![](https://i.imgur.com/YRPuoiS.png)
+
+* always-day: true/false - Вечный день в мирах
+* drops-remove-after-death: true/false - Удаление предметов после смерти игрока
+* flight-kick-disable: true/false - Отключение киков за полёт игрока (vanilla)
+* gravity-disable: true/false - Отключает гравитацию в майкрафте (wtf?)
+* cooldown-portal: true/false - Ставит задержку на телепортацию в 5 секунд.
+* disable-leaf-decay: true/false - Отключает опадание листвы
+* disable-weather: true/false - Отключает изменение погоды
+![](https://i.imgur.com/RRxHqsr.png)
+
+join-actions
+* custom-join-msg - кастомное сообщение игрока при входе
+* full-heal-on-join: true/false - Восстановление здоровья при входе
+* full-food-on-join: true/false - Восстановление голода при входе
+* default-gamemode: 0/1/2/3 - Установка режима игры игроку при входе
+* info-message - Отправляет сообщение с информацией игроку (если пусто не отправляет)
+
+effects: true/false - выдача эффектов при входе на сервер
+![](https://i.imgur.com/mjzERlj.png)
