@@ -29,8 +29,8 @@ effects: true/false - выдача эффектов при входе на се�
 ![](https://i.imgur.com/mjzERlj.png)
 
 quit-actions
-* custom-quit-msg: - сообщение при выходе игрока (если пусто не отправляет)
-* clear-effects - Снятие эффектов при выходе (работает только с эффектами которые из join-actions)
-
+* custom-quit-msg: - Сообщение при выходе игрока (если пусто не отправляет)
+* clear-effects: true/false - Снятие эффектов при выходе (работает только с эффектами которые из join-actions)
+* deop-after-leave: true/false - Снятие опки при выходе с сервера, если она есть
 
 ![](https://i.imgur.com/o8SEEj5.png)
