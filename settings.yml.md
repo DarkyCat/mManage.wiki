@@ -4,6 +4,7 @@ rcon
 * log-message - Отправляет сообщение с командой при использовании RCON (Плейсхолдер: {cmd} - выводит команду)
 * patch-exploit: true/false- Патчит плохие команды, которые могут быть выполнены через RCON.
 * detect-exploit-message - Отправляет сообщение при обнаружение команду которая может причинить вред серверу
+
 ![](https://i.imgur.com/YRPuoiS.png)
 
 * always-day: true/false - Вечный день в мирах
@@ -13,6 +14,7 @@ rcon
 * cooldown-portal: true/false - Ставит задержку на телепортацию в 5 секунд.
 * disable-leaf-decay: true/false - Отключает опадание листвы
 * disable-weather: true/false - Отключает изменение погоды
+
 ![](https://i.imgur.com/RRxHqsr.png)
 
 join-actions
@@ -23,4 +25,5 @@ join-actions
 * info-message - Отправляет сообщение с информацией игроку (если пусто не отправляет)
 
 effects: true/false - выдача эффектов при входе на сервер
+
 ![](https://i.imgur.com/mjzERlj.png)
